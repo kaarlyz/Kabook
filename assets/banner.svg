@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="100%" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1410"/>
+      <stop offset="100%" stop-color="#14241d"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8f064"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background rounded card -->
+  <rect width="960" height="280" rx="16" fill="url(#bgGrad)"/>
+  <rect width="958" height="278" x="1" y="1" rx="15" fill="none" stroke="#223b2f" stroke-width="1.5"/>
+
+  <!-- Center Content -->
+  <g transform="translate(480, 140)" text-anchor="middle">
+    <!-- Icon Symbol (Open Book + Audio Waves) -->
+    <g transform="translate(-18, -48) scale(1.1)">
+      <!-- Waveform Glow Accent -->
+      <path d="M 12 10 L 12 -12 L 18 20 L 24 -24 L 30 14 L 36 -6 L 42 0" fill="none" stroke="#c8f064" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" transform="translate(2, -2)"/>
+      <!-- Waveform Main -->
+      <path d="M 12 10 L 12 -12 L 18 20 L 24 -24 L 30 14 L 36 -6 L 42 0" fill="none" stroke="#c8f064" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Open Book Spine & Pages -->
+      <path d="M -36 16 C -20 10, -8 10, 0 14 C 8 10, 20 10, 36 16 L 36 -14 C 20 -20, 8 -20, 0 -16 C -8 -20, -20 -20, -36 -14 Z" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- Center seam -->
+      <line x1="0" y1="-16" x2="0" y2="14" stroke="#ffffff" stroke-width="3"/>
+    </g>
+
+    <!-- Title -->
+    <text y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif" font-size="38" font-weight="900" fill="#ffffff" letter-spacing="4">KABOOK</text>
+    
+    <!-- Subtitle Badge -->
+    <text y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif" font-size="13" font-weight="700" fill="#c8f064" letter-spacing="2">TELEGRAM BOOK SUMMARY &amp; AUDIO ENGINE</text>
+    
+    <!-- Description -->
+    <text y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif" font-size="12" font-weight="500" fill="#94a3b8" letter-spacing="0.5">5,790+ Bestsellers in 12-Min Summaries • In-App Chapter Reader • Headless PDF &amp; Audio Stream</text>
+  </g>
+</svg>

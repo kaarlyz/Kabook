@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.local
+
+# Databases & Cache
+*.sqlite
+*.sqlite3
+*.db
+cache/
+*.mp3
+*.pdf
+
+# Operating System Files
+.DS_Store
+Thumbs.db

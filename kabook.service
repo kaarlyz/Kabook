@@ -1,0 +1,14 @@
+[Unit]
+Description=F15 Library Telegram Bot Daemon (@f15libary_bot)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/vallencia/Projects/f15-telegram-bot
+ExecStart=/usr/bin/node /home/vallencia/Projects/f15-telegram-bot/index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=default.target

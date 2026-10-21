@@ -1,0 +1,26 @@
+{
+  "name": "kabook",
+  "version": "1.0.0",
+  "description": "High-Performance Telegram Bot Engine for 5,790+ Curated Book Summaries",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "book-summary",
+    "grammy",
+    "sqlite",
+    "pdf-generator",
+    "text-to-speech",
+    "audiobook"
+  ],
+  "author": "Eka Restu Syahputra <https://github.com/kaarlyz>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.8",
+    "grammy": "^1.46.0"
+  }
+}
